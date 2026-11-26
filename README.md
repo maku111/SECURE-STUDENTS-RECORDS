@@ -1,6 +1,6 @@
 # Secure Student Records — BIT3360 Advanced Databases
 
-A local XAMPP/PHP and MariaDB prototype demonstrating database security concepts including role-based access control (RBAC), PDO prepared statements, password hashing, and database audit logging via triggers[cite: 1, 2, 3, 6, 8].
+A local XAMPP/PHP and MariaDB prototype demonstrating database security concepts including role-based access control (RBAC), PDO prepared statements, password hashing, and database audit logging via triggers
 
 ## Group Members
 
@@ -16,7 +16,7 @@ A local XAMPP/PHP and MariaDB prototype demonstrating database security concepts
 
 * XAMPP with Apache and MariaDB running
 * PHP PDO MySQL extension enabled
-* `secure_student_db` database with `students` and `audit_logs` tables and triggers[cite: 1, 2, 8]
+* `secure_student_db` database with `students` and `audit_logs` tables and triggers
 
 ## Setup & Installation
 
@@ -35,4 +35,4 @@ A local XAMPP/PHP and MariaDB prototype demonstrating database security concepts
 
 ## Note
 
-This prototype is strictly for educational demonstration on a local machine using sample data. Do not deploy it publicly or use real student information[cite: 3, 8].
+This prototype is strictly for educational demonstration on a local machine using sample data. Do not deploy it publicly or use real student information.
